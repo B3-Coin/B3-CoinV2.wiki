@@ -21,3 +21,7 @@ Make sure that your `$datadir/b3coin.conf` has no `connect=` or `addnode=` lines
 - [Optional] if you want to do a full resync, delete `$datadir/database`, `$datadir/txleveldb`, and `$datadir/blk0001.dat` as well
 
 ### 4. Launch your new wallet
+
+### 5. (FN Owners)
+
+Please ensure you run the following to start your FN after wallet syncs:  fundamentalnode start
