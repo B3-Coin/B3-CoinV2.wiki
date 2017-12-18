@@ -22,8 +22,6 @@ Make sure that your `$datadir/b3coin.conf` has no `connect=` or `addnode=` lines
 
 ### 4. Launch your new wallet
 
-### 5. (FN Owners)
+### 5. For FN Owners
 
-Please ensure you run the following to start your FN after wallet syncs:
-
-fundamentalnode start
+Please ensure you run `fundamentalnode start` to start your FN after wallet syncs
