@@ -5,7 +5,7 @@ Instructions:
   - Mac: `~/Library/Application Support/B3-CoinV2`
   - Linux: `~/.B3-CoinV2/`
 
-### 0. Close your wallet
+### 0. Close your old wallet
 
 ### 1. Backup your wallet
 
