@@ -1,4 +1,4 @@
-Instructions:
+# Instructions
 
 #### datadir location
   - Windows: `%appdata%\B3-CoinV2\`
