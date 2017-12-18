@@ -1,5 +1,12 @@
+
+## General 
+
+## Wallet
+
 #### _Why does my wallet show "out of sync" when I have peers/connections?_
 >The wallet when it loads always shows "out of sync".  If there are no new blocks, then it will stay in this state regardless of number of connections until a new block is found.  Check B3 Block Explorer to validate the next block and after you see it -- your wallet should go to sync.  Link: https://chainz.cryptoid.info/b3/
+
+## Fundamental Node
 
 #### _I upgraded wallet on my FN (Fundamental Node) and the 1 FN coin has disappeared.  I can't find it in Coin Control.  Where did it go?_
 >To avoid FN owners from accidentally sending/spending the 1 FN coin, we implemented an unspent/hidden feature for this coin to avoid it from showing up as spendable.  Your wallet will still function as FN but that coin is now not in danger of being spent/destroyed.
