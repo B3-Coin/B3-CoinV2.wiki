@@ -17,7 +17,7 @@ Make sure that your `$datadir/b3coin.conf` has no `connect=` or `addnode=` lines
 
 ### 3. Delete old files
 
-Delete the `$datadir/peers.dat` file
-[Optional] if you want to do a full resync, delete `$datadir/database`, `$datadir/txleveldn`, and `$datadir/blk0001.dat` as well
+- Delete the `$datadir/peers.dat` file
+- [Optional] if you want to do a full resync, delete `$datadir/database`, `$datadir/txleveldn`, and `$datadir/blk0001.dat` as well
 
 ### 4. Launch your new wallet
