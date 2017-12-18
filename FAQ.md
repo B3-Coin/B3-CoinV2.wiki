@@ -1,8 +1,20 @@
 
 ## General 
 
-#### Where can I download the wallet for B3 Coin?
-> Y
+#### _Where can I download the wallet for B3 Coin?_
+> You can always find the latest stable release at https://github.com/B3-Coin/B3-CoinV2/releases/latest
+
+#### _Is there a website for B3 Coin?_
+> Yes, you can find it at http://www.b3coin.net/
+
+#### _Is there a community chat?_
+> Yes, you can join our discord by clicking [here](https://discord.gg/ARpuv79)
+
+#### _Where can I see the explorer?_
+> You can view the explorer at https://chainz.cryptoid.info/b3/
+
+#### _Where can I buy B3 Coin?_
+> Comming soon!
 
 ## Wallet
 
