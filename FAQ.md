@@ -1,6 +1,9 @@
 
 ## General 
 
+#### Where can I download the wallet for B3 Coin?
+> Y
+
 ## Wallet
 
 #### _Why does my wallet show "out of sync" when I have peers/connections?_
@@ -9,10 +12,9 @@
 ## Fundamental Node
 
 #### _I upgraded wallet on my FN (Fundamental Node) and the 1 FN coin has disappeared.  I can't find it in Coin Control.  Where did it go?_
->To avoid FN owners from accidentally sending/spending the 1 FN coin, we implemented an unspent/hidden feature for this coin to avoid it from showing up as spendable.  Your wallet will still function as FN but that coin is now not in danger of being spent/destroyed.
+> To avoid FN owners from accidentally sending/spending the 1 FN coin, we implemented an unspent/hidden feature for this coin to avoid it from showing up as spendable.  Your wallet will still function as FN but that coin is now not in danger of being spent/destroyed.
 
 #### _How is FN burn in this wallet different than previous wallets?_
->Due to a virtual swap, both B3 or kB3 are units of currency in the new B3 wallet.  You can change the display of B3 or kB3 to your preference in Preferences -> Display (Mac) or Settings -> Options -> Display (Windows).  You have 2 options:
-
+>Due to a virtual swap, both B3 or kB3 are units of currency in the new B3 wallet.  You can change the display of B3 or kB3 to your preference in Preferences -> Display (Mac) or Settings -> Options -> Display (Windows).  You have 2 options:  
 >1. Send 25000001 **B3** coins to burn (buy) an FN
 >2. Send 25000.001 **kB3** coins to burn (buy) an FN.
