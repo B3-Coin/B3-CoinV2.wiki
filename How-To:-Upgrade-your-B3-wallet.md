@@ -1,6 +1,6 @@
 # Instructions
 
-#### datadir location
+#### `datadir` location
   - Windows: `%appdata%\B3-CoinV2\`
   - Mac: `~/Library/Application Support/B3-CoinV2`
   - Linux: `~/.B3-CoinV2/`
