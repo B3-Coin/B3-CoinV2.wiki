@@ -7,5 +7,5 @@
 #### _How is FN burn in this wallet different than previous wallets?_
 >Due to a virtual swap, both B3 or kB3 are units of currency in the new B3 wallet.  You can change the display of B3 or kB3 to your preference in Preferences -> Display (Mac) or Settings -> Options -> Display (Windows).  You have 2 options:
 
-1. Send 25000001 **B3** coins to burn (buy) an FN
-2. Send 25000.001 **kB3** coins to burn (buy) an FN.
+>1. Send 25000001 **B3** coins to burn (buy) an FN
+>2. Send 25000.001 **kB3** coins to burn (buy) an FN.
