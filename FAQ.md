@@ -24,7 +24,7 @@
 ## Fundamental Node
 
 #### _I upgraded wallet on my FN (Fundamental Node) and the 1 FN coin has disappeared.  I can't find it in Coin Control.  Where did it go?_
-> To avoid FN owners from accidentally sending/spending the 1 FN coin, we implemented an unspent/hidden feature for this coin to avoid it from showing up as spendable.  Your wallet will still function as FN but that coin is now not in danger of being spent/destroyed.
+> To avoid FN owners from accidentally sending/spending the 1 FN coin, we implemented an unspent/hidden feature for this coin to avoid it from showing up as spendable.  Your wallet will still function as FN but that coin is now not in danger of being spent/destroyed.  Please note that the FN 1 coin is hidden but can still stake and therefore it is CRITICAL you do not enable staking on your FN wallet (keep staking=0 in your b3coin.conf as instructed during the setup process).
 
 #### _How is FN burn in this wallet different than previous wallets?_
 >Due to a virtual swap, both B3 or kB3 are units of currency in the new B3 wallet.  You can change the display of B3 or kB3 to your preference in Preferences -> Display (Mac) or Settings -> Options -> Display (Windows).  You have 2 options:  
