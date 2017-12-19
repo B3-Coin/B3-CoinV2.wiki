@@ -13,7 +13,8 @@ Copy `$datadir/wallet.dat` to a safe location
 
 ### 2. Edit your `b3coin.conf`
 
-Make sure that your `$datadir/b3coin.conf` has no `connect=` or `addnode=` lines on it
+Make sure that your `$datadir/b3coin.conf` has no `connect=` or `addnode=` lines on it. 
+If this is an FN wallet, please leave the other lines in there.
 
 ### 3. Delete old files
 
