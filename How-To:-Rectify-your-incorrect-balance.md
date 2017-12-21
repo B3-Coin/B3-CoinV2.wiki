@@ -5,6 +5,8 @@
   - Linux: `~/.B3-CoinV2/`
 
 ## Option 1: Use the repairwallet command
+### 0.	Backup your wallet
+Copy $datadir/wallet.dat to a safe location
 ### 1.	Unlock your wallet
 If your wallet is encrypted, click the Unlock Wallet button, uncheck the checkbox “Unlock for staking only”, type your passphrase and click OK.
 ### 2.	Repair your wallet
