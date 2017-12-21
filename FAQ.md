@@ -21,6 +21,9 @@
 #### _Why does my wallet show "out of sync" when I have peers/connections?_
 >The wallet when it loads always shows "out of sync".  If there are no new blocks, then it will stay in this state regardless of number of connections until a new block is found.  Check B3 Block Explorer to validate the next block and after you see it -- your wallet should go to sync.  Link: https://chainz.cryptoid.info/b3/
 
+#### _Why does the blockchain show that coins are going to a different wallet than mine?_
+>These addresses you might see are called "change addresses". One wallet may have many changes addresses. You can check which change addresses belong to you by running "listaddressgroupings" in the wallet console.
+
 ## Fundamental Node
 
 #### _I upgraded wallet on my FN (Fundamental Node) and the 1 FN coin has disappeared.  I can't find it in Coin Control.  Where did it go?_
