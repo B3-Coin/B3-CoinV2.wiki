@@ -14,7 +14,7 @@
 > You can view the explorer at https://chainz.cryptoid.info/b3/
 
 #### _Where can I buy B3 Coin?_
-> Comming soon!
+> CoinExchange - https://www.coinexchange.io
 
 ## Wallet
 
