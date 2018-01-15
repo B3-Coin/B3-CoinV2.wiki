@@ -3,7 +3,7 @@
   - Windows: `%appdata%\B3-CoinV2\`
   - Mac: `~/Library/Application Support/B3-CoinV2`
   - Linux: `~/.B3-CoinV2/`
-## Before attempting the fixes below, please verify your wallet is on the correct block/chain. Compare your wallet's block number with the one on [CryptoID](https://chainz.cryptoid.info/b3/)
+## Before attempting the fixes below, please verify your wallet version of 3.1.1.2 and it is on the correct block/chain. Compare your wallet's block number with the one on [CryptoID](https://chainz.cryptoid.info/b3/)
 ## Option 1: Use the repairwallet command
 ### 0.	Backup your wallet
 Copy $datadir/wallet.dat to a safe location
