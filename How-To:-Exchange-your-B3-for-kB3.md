@@ -6,6 +6,7 @@ B3 and kB3 are still the same coin, the virtual swap that took place only change
 In the wallet, select Settings -> Options -> Display and select kB3 in 'unit to show amounts in'. Your balance is now displayed in kB3.
 
 ## Option 2: CoinExchange.io
+**Warning - It is advisable to convert a small amount before converting all of your funds just to make sure it works. Be safe!!**
 ### 1. Log in to CoinExchange.io
 Log in to CE. If you do not have an account yet you will need to create one
 ### 2. Open the kB3 market page
