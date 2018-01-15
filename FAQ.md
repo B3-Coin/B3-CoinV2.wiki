@@ -24,6 +24,8 @@
 #### _Why does the blockchain show that coins are going to a different wallet than mine?_
 >These addresses you might see are called "change addresses". One wallet may have many changes addresses. You can check which change addresses belong to you by running "listaddressgroupings" in the wallet console.
 
+See this helpful video: https://www.youtube.com/watch?v=n7Omnmb6AoM
+
 ## Fundamental Node
 
 #### _I upgraded wallet on my FN (Fundamental Node) and the 1 FN coin has disappeared.  I can't find it in Coin Control.  Where did it go?_
