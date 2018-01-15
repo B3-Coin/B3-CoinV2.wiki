@@ -5,7 +5,7 @@
 > You can always find the latest stable release at https://github.com/B3-Coin/B3-CoinV2/releases/latest
 
 #### _Is there a website for B3 Coin?_
-> Yes, you can find it at http://www.b3coin.net/
+> Yes, you can find it at http://www.b3coin.io/
 
 #### _Is there a community chat?_
 > Yes, you can join our discord by clicking [here](https://discord.gg/ARpuv79)
